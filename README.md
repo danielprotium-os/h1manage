@@ -1,4 +1,4 @@
-# h1manage
+# h2manage
 
 ## H2Pilot Manager
 
